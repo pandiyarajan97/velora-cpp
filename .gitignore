@@ -1,0 +1,8 @@
+.DS_Store
+.env
+craft
+test_runner
+*.o
+*.dSYM/
+build/
+storage/logs/*.log
